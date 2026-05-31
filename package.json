@@ -1,0 +1,17 @@
+{
+  "name": "wechat-article-gen",
+  "version": "1.0.0",
+  "description": "公众号文章自动生成 + 飞书存储工作流",
+  "main": "run.js",
+  "scripts": {
+    "start": "node run.js",
+    "setup": "node scripts/setup-bitable.js",
+    "scheduled": "node run-scheduled.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "puppeteer-core": "^25.1.0",
+    "winston": "^3.13.0"
+  }
+}

@@ -1,0 +1,56 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+.env.local
+.env.*.local
+
+# logs
+logs/
+*.log
+feishu-bot.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# generated articles and private content
+articles/
+
+# debug screenshots and diagnostic scripts
+debug/
+debug-*.png
+
+# browser/session data
+.wechat-cookies.json
+.chrome-user-data/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# temporary files
+*.tmp
+*.bak
+*.cache
+
+# images generated during debugging
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# screenshots at project root
+公众号文章自动化工作流搭建说明.md
+
+# Claude Code project config
+.claude/

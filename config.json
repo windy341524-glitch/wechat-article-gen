@@ -1,0 +1,24 @@
+{
+  "llm": {
+    "apiUrl": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "maxTokens": 4096,
+    "temperature": 0.7
+  },
+  "bitable": {
+    "appName": "公众号文章管理",
+    "tableName": "文章库"
+  },
+  "topicQueue": [
+    { "topic": "AI在教育领域的变革", "keywords": "个性化学习,智能辅导,因材施教", "done": false },
+    { "topic": "2025年远程办公工具对比", "keywords": "协作效率,团队管理,数字化转型", "done": false },
+    { "topic": "普通人如何利用AI提升工作效率", "keywords": "ChatGPT,自动化,办公技巧", "done": false }
+  ],
+  "defaultTopicStrategy": "round-robin",
+  "fallbackTopic": "今日科技热点速递",
+  "article": {
+    "minWords": 1500,
+    "maxWords": 2500,
+    "style": "专业但易读，适合碎片化阅读，多用短句和小段落"
+  }
+}
